@@ -1,4 +1,4 @@
-THRESHOLD = 0.70
+THRESHOLD = 0.65
 
 
 def is_at_risk(score):
