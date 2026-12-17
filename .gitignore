@@ -2,3 +2,4 @@
 data/raw/
 models/*.joblib
 __pycache__/
+!models/churn_model.joblib
